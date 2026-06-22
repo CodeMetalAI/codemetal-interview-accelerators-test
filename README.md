@@ -66,7 +66,7 @@ To build the native baseline project, open your terminal and run:
 
 ### 5\. Evaluation Criteria & Matrix
 
-Submissions are graded objectively based on architectural and optimization awareness, execution speed, and software engineering safety. There is no single correct answer - the test is designed to be open ended. So feel free to consider any appropriate hardware to accelerate the given type of code. Also, feel free to rewrite the code into any hardware-specific language of choice (CUDA, OpenCL, OpenMP, etc.)
+Submissions are graded objectively based on architectural and optimization awareness, execution speed, and software engineering safety. There is no single correct answer - the test is designed to be open ended. So feel free to consider any appropriate and accessible hardware (CPUs, GPUs, FPGAs, etc.) to accelerate the given type of code. Also, feel free to rewrite the code into any hardware-specific language of choice (CUDA, OpenCL, OpenMP, etc.)
 
 * * *
 
