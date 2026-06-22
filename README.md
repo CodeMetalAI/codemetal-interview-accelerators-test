@@ -60,7 +60,7 @@ To build the native baseline project, open your terminal and run:
     # Execute performance benchmark
     ./bin/nms_pipeline_bench
   
-**NOTE**: The code has been tested on 1) MacOS Sequoia, running on Apple M3 Max and 2) Ubuntu running on AMD 64. It should work on other hardware devices running MacOS/Linux. Moreover, the code has not been tested on Windows. If you find any issues in the code, please fix them before proceeding.
+**NOTE**: The code has been tested on 1) MacOS Sequoia, running on Apple M3 Max and 2) Ubuntu-24.04 running on AMD EPYC 9575F 64-Core Processor. It should work on other hardware devices running MacOS/Linux. Moreover, the code has not been tested on Windows. If you find any issues in the code, please fix them before proceeding.
 
 * * *
 
