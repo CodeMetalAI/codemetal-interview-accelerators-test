@@ -72,6 +72,8 @@ Submissions are graded objectively based on architectural and optimization aware
 
 ### 6\. Submission Deliverables
 
+Please create a new private repository for your solution and share it with us when the assignment is complete.
+
 Your final submission must contain the modified code repository alongside a brief **Engineering Report** (`REPORT.md` or PDF) covering:
 
 *   **Host Hardware Specifications**: Detailed profile of your benchmarking station (CPU architecture, SIMD vector flags available, L1/L2/L3 cache capacities, GPU model if applicable).
@@ -81,9 +83,16 @@ Your final submission must contain the modified code repository alongside a brie
     *   System efficiency metrics (e.g., memory bandwidth consumption, hardware utilization).
 *   **Architectural Reflection**: A concise commentary describing your design choices, memory optimization methodologies, and how you broke through specific hardware constraints.
 
+Please add the following users as read-only collaborators to your solution repository:
+
+`nhasabnic`
+
+`basurahombre`
+
+Only add collaborators when you are ready for us to review the submission, and please notify us that you are done at the following email address: niranjan@codemetal.ai
+
 * * *
 
 ### 7\. Use of AI
 
 You are free to use AI models with this test. However, we would like the report to mention how AI was used, specific prompts being used, and what was your experience using it. Although, we are okay with the use of AI, We will definitely give more credit to if AI is not used.
-
