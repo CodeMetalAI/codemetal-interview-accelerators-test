@@ -86,7 +86,7 @@ Your final submission must contain the modified code repository alongside a brie
 Please add the following users as read-only collaborators to your solution repository:
 
 `nhasabnic`
-
+`MattFry93`
 `basurahombre`
 
 Only add collaborators when you are ready for us to review the submission, and please notify us that you are done at the following email address: niranjan@codemetal.ai
