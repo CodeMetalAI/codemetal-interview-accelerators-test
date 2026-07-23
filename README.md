@@ -88,6 +88,7 @@ Please add the following users as read-only collaborators to your solution repos
 `nhasabnic`
 `MattFry93`
 `basurahombre`
+`rdmarsh2`
 
 Only add collaborators when you are ready for us to review the submission, and please notify us that you are done at the following email address: niranjan@codemetal.ai
 
